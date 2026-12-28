@@ -14,9 +14,10 @@ Hi, I'm Burak Yiğit Solmaz. I'm a Computer Programming student at Ankara Univer
 ### GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=burakyigitsolmaz&show_icons=true&theme=tokyonight&hide_border=true" alt="Burak's GitHub Stats" />
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=burakyigitsolmaz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+  <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=burakyigitsolmaz&show_icons=true&theme=tokyonight&hide_border=true" alt="Burak's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=burakyigitsolmaz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
 </p>
+
 
 ---
 
