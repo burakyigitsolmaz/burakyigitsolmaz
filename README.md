@@ -29,8 +29,8 @@ Hi, I'm Burak Yiğit Solmaz. I'm a Computer Programming student at Ankara Univer
 &nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/burakyigitsolmaz)
 &nbsp;
-[![View My CV](https://img.shields.io/badge/CV-VIEW%20MY%20CV-000000?style=for-the-badge&labelColor=FF1A1A&logo=adobeacrobatreader&logoColor=white)](https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_Solmaz_CV.pdf)
+[![CV TR](https://img.shields.io/badge/CV-TR-000000?style=for-the-badge&labelColor=FF1A1A&logo=adobeacrobatreader&logoColor=white)](https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_Solmaz_CV.pdf)
 &nbsp;
-[![Europass CV](https://img.shields.io/badge/CV-EUROPASS-000000?style=for-the-badge&labelColor=FF1A1A&logo=adobeacrobatreader&logoColor=white)](https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_SolmazEu.pdf)
+[![CV EU](https://img.shields.io/badge/CV-EU-000000?style=for-the-badge&labelColor=FF1A1A&logo=adobeacrobatreader&logoColor=white)](https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_SolmazEu.pdf)
 
 
