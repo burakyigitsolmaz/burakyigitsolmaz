@@ -23,19 +23,14 @@ Hi, I'm Burak Yiğit Solmaz. I'm a Computer Programming student at Ankara Univer
 
 ### Connect with me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/burakyigitsolmaz/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:solmazburakss@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.instagram.com/burakyigitsolmaz"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/burakyigitsolmaz/)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:solmazburakss@gmail.com)
+&nbsp;
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/burakyigitsolmaz)
+&nbsp;
+[![View My CV](https://img.shields.io/badge/CV-VIEW%20MY%20CV-000000?style=for-the-badge&labelColor=FF1A1A&logo=adobeacrobatreader&logoColor=white)](https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_Solmaz_CV.pdf)
+&nbsp;
+[![Europass CV](https://img.shields.io/badge/CV-EUROPASS-000000?style=for-the-badge&labelColor=FF1A1A&logo=adobeacrobatreader&logoColor=white)](https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_SolmazEu.pdf)
 
-<p align="left">
-  <a href="https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_Solmaz_CV.pdf">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=000000&height=70&text=VIEW%20MY%20CV&fontColor=FF1A1A&fontSize=22" alt="View My CV">
-  </a>
-  &nbsp;
-  <a href="https://github.com/burakyigitsolmaz/burakyigitsolmaz/blob/main/Burak_Yigit_SolmazEu.pdf">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=000000&height=70&text=EUROPASS%20CV&fontColor=FF1A1A&fontSize=22" alt="Europass CV">
-  </a>
-</p>
 
