@@ -11,7 +11,7 @@
 ### Tech Stack & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,csharp,html,css,js,mysql,mssql,unity,blender,vscode,git" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,csharp,html,css,php,js,mysql,mssql,unity,blender,vscode,git" />
 </p>
 
 ---
