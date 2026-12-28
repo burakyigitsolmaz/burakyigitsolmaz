@@ -1,10 +1,5 @@
-### Burak Yiğit Solmaz
+Hi, I'm Burak Yiğit Solmaz. I'm a Computer Programming student at Ankara University Nallıhan MYO. I work with C-family languages, PHP, JavaScript, and SQL, building everything from web interfaces and databases to coursework projects. On the side, I experiment with Unity and Blender for game and 3D work. As a hobby, I'm also into fitness and combat sports.
 
-- Computer Programming student at Ankara University Nallıhan MYO.
-- Focused on Game Development (Unity, C#) and 3D Modeling (Blender).
-- Experienced in core programming fundamentals, object-oriented concepts, and databases (C, C++, C#, MySQL, MS SQL).
-- Developing web interfaces with HTML, CSS, and JavaScript.
-- Interested in fitness, strength training, and combat sports.
 
 ---
 
